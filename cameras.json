@@ -7,13 +7,6 @@
     "url": "https://www.camaramar.com/webcam/galicia_a-coruna_barranan#id=15"
   },
   {
-    "name": "Balieiros – Playa de Balieiros (Camaramar)",
-    "province": "A Coruña",
-    "town": "Balieiros",
-    "type": "web",
-    "url": "https://www.camaramar.com/webcam/galicia_a-coruna_balieiros#id=1"
-  },
-  {
     "name": "Bergondo – Playa de A Cabana (Camaramar)",
     "province": "A Coruña",
     "town": "Bergondo",
@@ -158,20 +151,6 @@
     "url": "https://www.camaramar.com/webcam/galicia_a-coruna_puertofinisterre#id=46"
   },
   {
-    "name": "A Ladeira – Playa da Ladeira (Camaramar)",
-    "province": "A Coruña",
-    "town": "A Ladeira",
-    "type": "web",
-    "url": "https://www.camaramar.com/webcam/galicia_a-coruna_ladeira#id=42"
-  },
-  {
-    "name": "A Lagoa – Playa da Lagoa (Camaramar)",
-    "province": "A Coruña",
-    "town": "A Lagoa",
-    "type": "web",
-    "url": "https://www.camaramar.com/webcam/galicia_a-coruna_alagoa#id=89"
-  },
-  {
     "name": "A Laracha – Playa de Caión (Camaramar)",
     "province": "A Coruña",
     "town": "A Laracha",
@@ -265,13 +244,6 @@
     "insecure_ssl": true
   },
   {
-    "name": "Outes – Centro Náutico do Freixo (clip, Concello)",
-    "province": "A Coruña",
-    "town": "Outes",
-    "type": "direct",
-    "url": "https://turismo.outes.gal/wp-content/uploads/webcampraia/webcam.mp4"
-  },
-  {
     "name": "Porto do Son – Playa de Aguieira (Camaramar)",
     "province": "A Coruña",
     "town": "Porto do Son",
@@ -284,6 +256,20 @@
     "town": "Porto do Son",
     "type": "web",
     "url": "https://www.camaramar.com/webcam/galicia_a-coruna_furnas#id=20"
+  },
+  {
+    "name": "Ribeira – Playa da Ladeira, Corrubedo (Camaramar)",
+    "province": "A Coruña",
+    "town": "Ribeira",
+    "type": "web",
+    "url": "https://www.camaramar.com/webcam/galicia_a-coruna_ladeira#id=42"
+  },
+  {
+    "name": "Ribeira – Playa de Balieiros, Corrubedo (Camaramar)",
+    "province": "A Coruña",
+    "town": "Ribeira",
+    "type": "web",
+    "url": "https://www.camaramar.com/webcam/galicia_a-coruna_balieiros#id=1"
   },
   {
     "name": "Ribeira – Playa de Coroso (Camaramar)",
@@ -392,6 +378,13 @@
     "url": "https://ipcamlive.com/player/player.php?alias=pantin&autoplay=1&mute=1"
   },
   {
+    "name": "Valdoviño – Playa da Lagoa (Camaramar)",
+    "province": "A Coruña",
+    "town": "Valdoviño",
+    "type": "web",
+    "url": "https://www.camaramar.com/webcam/galicia_a-coruna_alagoa#id=89"
+  },
+  {
     "name": "Valdoviño – Playa de Pantín (Camaramar)",
     "province": "A Coruña",
     "town": "Valdoviño",
@@ -406,13 +399,6 @@
     "url": "https://www.camaramar.com/webcam/galicia_a-coruna_valdovino#id=12"
   },
   {
-    "name": "Burela (Hispacams)",
-    "province": "Lugo",
-    "town": "Burela",
-    "type": "rtsp_me",
-    "url": "https://rtsp.me/embed/BEiyZsYf/"
-  },
-  {
     "name": "Burela – Praia do Portelo (vision-environnement)",
     "province": "Lugo",
     "town": "Burela",
@@ -420,19 +406,11 @@
     "url": "https://rtsp.me/embed/z2tN3n5E/"
   },
   {
-    "name": "O Cebreiro (CRTVG)",
+    "name": "Burela (Hispacams)",
     "province": "Lugo",
-    "town": "O Cebreiro",
-    "type": "direct",
-    "url": "https://www.crtvg.es:1555/hls/cebreiro/index.m3u8",
-    "insecure_ssl": true
-  },
-  {
-    "name": "Covas – Playa de Covas (Camaramar)",
-    "province": "Lugo",
-    "town": "Covas",
-    "type": "web",
-    "url": "https://www.camaramar.com/webcam/galicia_lugo_covas#id=43"
+    "town": "Burela",
+    "type": "rtsp_me",
+    "url": "https://rtsp.me/embed/BEiyZsYf/"
   },
   {
     "name": "Foz – Playa da Rapadoira (Camaramar)",
@@ -464,6 +442,14 @@
     "url": "https://rtsp.me/embed/ey2QiR5H/"
   },
   {
+    "name": "Pedrafita do Cebreiro – O Cebreiro (CRTVG)",
+    "province": "Lugo",
+    "town": "Pedrafita do Cebreiro",
+    "type": "direct",
+    "url": "https://www.crtvg.es:1555/hls/cebreiro/index.m3u8",
+    "insecure_ssl": true
+  },
+  {
     "name": "Portomarín (CRTVG)",
     "province": "Lugo",
     "town": "Portomarín",
@@ -493,9 +479,9 @@
     "url": "https://rtsp.me/embed/6QYaBsGS/"
   },
   {
-    "name": "San Román – Playa de San Román (Area Grande) (Camaramar)",
+    "name": "O Vicedo – Playa de San Román (Area Grande) (Camaramar)",
     "province": "Lugo",
-    "town": "San Román",
+    "town": "O Vicedo",
     "type": "web",
     "url": "https://www.camaramar.com/webcam/galicia_lugo_sanroman#id=44"
   },
@@ -506,6 +492,13 @@
     "type": "web",
     "url": "https://v.angelcam.com/iframe?v=enr0e6z7l8&autoplay=1",
     "referer": "https://www.hispacams.com/"
+  },
+  {
+    "name": "Viveiro – Playa de Covas (Camaramar)",
+    "province": "Lugo",
+    "town": "Viveiro",
+    "type": "web",
+    "url": "https://www.camaramar.com/webcam/galicia_lugo_covas#id=43"
   },
   {
     "name": "Celanova (CRTVG)",
@@ -591,11 +584,11 @@
     "insecure_ssl": true
   },
   {
-    "name": "Agrelo – Playa de Agrelo (Camaramar)",
+    "name": "Baiona – Cabo Silleiro (emisión actual)",
     "province": "Pontevedra",
-    "town": "Agrelo",
-    "type": "web",
-    "url": "https://www.camaramar.com/webcam/galicia_pontevedra_agrelo#id=79"
+    "town": "Baiona",
+    "type": "youtube",
+    "url": "9qjPCDPeIPA"
   },
   {
     "name": "Baiona – Cabo Silleiro (Skyline)",
@@ -620,11 +613,11 @@
     "insecure_ssl": true
   },
   {
-    "name": "Baiona – Cabo Silleiro (emisión actual)",
+    "name": "Bueu – Playa de Agrelo (Camaramar)",
     "province": "Pontevedra",
-    "town": "Baiona",
-    "type": "youtube",
-    "url": "9qjPCDPeIPA"
+    "town": "Bueu",
+    "type": "web",
+    "url": "https://www.camaramar.com/webcam/galicia_pontevedra_agrelo#id=79"
   },
   {
     "name": "Cangas – Playa de Menduiña (Ría de Aldán) (Camaramar)",
@@ -639,13 +632,6 @@
     "town": "Cangas",
     "type": "web",
     "url": "https://www.camaramar.com/webcam/galicia_pontevedra_rodeira#id=88"
-  },
-  {
-    "name": "Combarro – Playa de A Seca (Camaramar)",
-    "province": "Pontevedra",
-    "town": "Combarro",
-    "type": "web",
-    "url": "https://www.camaramar.com/webcam/galicia_pontevedra_seca#id=77"
   },
   {
     "name": "O Grove (CRTVG)",
@@ -693,25 +679,11 @@
     "url": "https://58f14c0895a20.streamlock.net/live/waira.stream/playlist.m3u8"
   },
   {
-    "name": "Noalla – Playa de A Lanzada (streamlock)",
+    "name": "Poio – Playa de A Seca, Combarro (Camaramar)",
     "province": "Pontevedra",
-    "town": "Noalla",
-    "type": "direct",
-    "url": "https://622a10e8864f7.streamlock.net/directo/noalla.stream/playlist.m3u8"
-  },
-  {
-    "name": "Noalla – Playa de A Lanzada (Camaramar)",
-    "province": "Pontevedra",
-    "town": "Noalla",
+    "town": "Poio",
     "type": "web",
-    "url": "https://www.camaramar.com/webcam/galicia_pontevedra_lanzada#id=9"
-  },
-  {
-    "name": "Noalla – Playa de A Lanzada Sur (Camaramar)",
-    "province": "Pontevedra",
-    "town": "Noalla",
-    "type": "web",
-    "url": "https://www.camaramar.com/webcam/galicia_pontevedra_lanzadasur#id=58"
+    "url": "https://www.camaramar.com/webcam/galicia_pontevedra_seca#id=77"
   },
   {
     "name": "Pontevedra (CRTVG)",
@@ -719,21 +691,6 @@
     "town": "Pontevedra",
     "type": "direct",
     "url": "https://www.crtvg.es:1556/hls/pontevedra/index.m3u8",
-    "insecure_ssl": true
-  },
-  {
-    "name": "Portonovo – Club Náutico (Hispacams)",
-    "province": "Pontevedra",
-    "town": "Portonovo",
-    "type": "rtsp_me",
-    "url": "https://rtsp.me/embed/iHNy62rN/"
-  },
-  {
-    "name": "Portonovo (CRTVG)",
-    "province": "Pontevedra",
-    "town": "Portonovo",
-    "type": "direct",
-    "url": "https://www.crtvg.es:1556/hls/portonovo/index.m3u8",
     "insecure_ssl": true
   },
   {
@@ -749,6 +706,42 @@
     "town": "Sanxenxo",
     "type": "rtsp_me",
     "url": "https://rtsp.me/embed/AEy2Ahn5/"
+  },
+  {
+    "name": "Sanxenxo – Playa de A Lanzada (Camaramar)",
+    "province": "Pontevedra",
+    "town": "Sanxenxo",
+    "type": "web",
+    "url": "https://www.camaramar.com/webcam/galicia_pontevedra_lanzada#id=9"
+  },
+  {
+    "name": "Sanxenxo – Playa de A Lanzada (streamlock)",
+    "province": "Pontevedra",
+    "town": "Sanxenxo",
+    "type": "direct",
+    "url": "https://622a10e8864f7.streamlock.net/directo/noalla.stream/playlist.m3u8"
+  },
+  {
+    "name": "Sanxenxo – Playa de A Lanzada Sur (Camaramar)",
+    "province": "Pontevedra",
+    "town": "Sanxenxo",
+    "type": "web",
+    "url": "https://www.camaramar.com/webcam/galicia_pontevedra_lanzadasur#id=58"
+  },
+  {
+    "name": "Sanxenxo – Portonovo (CRTVG)",
+    "province": "Pontevedra",
+    "town": "Sanxenxo",
+    "type": "direct",
+    "url": "https://www.crtvg.es:1556/hls/portonovo/index.m3u8",
+    "insecure_ssl": true
+  },
+  {
+    "name": "Sanxenxo – Portonovo, Club Náutico (Hispacams)",
+    "province": "Pontevedra",
+    "town": "Sanxenxo",
+    "type": "rtsp_me",
+    "url": "https://rtsp.me/embed/iHNy62rN/"
   },
   {
     "name": "Sanxenxo (CRTVG)",
